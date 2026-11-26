@@ -1,0 +1,5 @@
+- [x] Localize `activity_new_collection.xml`
+- [x] Localize `fragment_translate.xml`
+- [x] Localize `bottom_sheet_languages.xml`
+- [x] Update `TranslateFragment.java` with Vietnamese language names and status messages
+- [x] Verify build and UI consistency
