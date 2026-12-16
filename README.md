@@ -20,7 +20,7 @@ English AI Learning App là một ứng dụng di động Android kết hợp v�
 
 ## 2. Hướng dẫn Cài đặt & Cấu hình Mô hình AI (Ollama + Llama 3.1)
 
-> **Thành viên thực hiện**: Nguyễn Đăng Khôi  
+> **Thành viên thực hiện**: Nguyễn Mạnh Hưng
 > **Phạm vi chức năng**:
 > - Use case: "Chat với AI" (Trợ lý ngôn ngữ tương tác với Llama 3.1)
 > - Use case: "Tóm tắt văn bản bằng AI" (Trích xuất luận điểm tự động)
